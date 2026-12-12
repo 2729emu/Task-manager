@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
     <title>Personal Task Manager</title>
   </head>
   <body>
@@ -113,9 +114,11 @@
             <strong>Due Date:</strong>
             <time datetime="2026-12-12">December 12, 2026</time>
           </p>
-          <p><strong>Priority:</strong> High</p>
+    <p class="priority high">
+  <strong>Priority:</strong> High
+</p>
           <p><strong>Category:</strong> Study</p>
-          <p><strong>Status:</strong> In Progress</p>
+          <p class="status in-progress"><strong>Status:</strong> In Progress</p>
 
           <input type="checkbox" id="task1-complete" />
           <label for="task1-complete">Mark as completed</label>
@@ -132,9 +135,11 @@
             <strong>Due Date:</strong>
             <time datetime="2026-12-13">December 13, 2026</time>
           </p>
-          <p><strong>Priority:</strong> High</p>
+<p class="priority high">
+  <strong>Priority:</strong> High
+</p>
           <p><strong>Category:</strong> Study</p>
-          <p><strong>Status:</strong> Pending</p>
+          <p class="status pending"><strong>Status:</strong> Pending</p>
 
           <input type="checkbox" id="task2-complete" />
           <label for="task2-complete">Mark as completed</label>
@@ -151,9 +156,11 @@
             <strong>Due Date:</strong>
             <time datetime="2026-12-14">December 14, 2026</time>
           </p>
-          <p><strong>Priority:</strong> Medium</p>
+<p class="priority high">
+  <strong>Priority:</strong> Medium
+</p>
           <p><strong>Category:</strong> Work</p>
-          <p><strong>Status:</strong> Pending</p>
+          <p class="status pending"><strong>Status:</strong> Pending</p>
 
           <input type="checkbox" id="task3-complete" />
           <label for="task3-complete">Mark as completed</label>
@@ -162,17 +169,19 @@
           <button type="button">Delete</button>
         </article>
 
-        <article>
-          <h3>Organize Study Notes</h3>
+        <article class="completed">
+  <h3>Organize Study Notes</h3>
           <p>Arrange lecture notes into organized study materials.</p>
 
           <p>
             <strong>Due Date:</strong>
             <time datetime="2026-12-15">December 15, 2026</time>
           </p>
-          <p><strong>Priority:</strong> Low</p>
+<p class="priority low">
+  <strong>Priority:</strong> Low
+</p>
           <p><strong>Category:</strong> Personal</p>
-          <p><strong>Status:</strong> Completed</p>
+          <p class="status completed"><strong>Status:</strong> Completed</p>
 
           <input type="checkbox" id="task4-complete" checked />
           <label for="task4-complete">Mark as completed</label>
@@ -189,9 +198,11 @@
             <strong>Due Date:</strong>
             <time datetime="2026-12-16">December 16, 2026</time>
           </p>
-          <p><strong>Priority:</strong> Medium</p>
+<p class="priority medium">
+  <strong>Priority:</strong> Medium
+</p>
           <p><strong>Category:</strong> Health</p>
-          <p><strong>Status:</strong> Pending</p>
+          <p class="status pending"><strong>Status:</strong> Pending</p>
 
           <input type="checkbox" id="task5-complete" />
           <label for="task5-complete">Mark as completed</label>
@@ -226,6 +237,10 @@
           <h3>Health</h3>
           <p>Tasks related to exercise, fitness, and personal well-being.</p>
         </article>
+        <article>
+  <h3>Other</h3>
+  <p>Tasks that do not belong to the other categories.</p>
+</article>
       </section>
       <section id="search-filter">
         <h2>Search and Filter Tasks</h2>
